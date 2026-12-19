@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+venv/
+
+# Local offline model binaries (large weights kept locally, documented in models/README.md)
+models/*.pt
+models/*.onnx
+
+# Runtime database and generated media
+data/app.db
+data/app.db-*
+data/uploads/*
+data/crops/*
+data/annotated/*
+!data/uploads/.gitkeep
+!data/crops/.gitkeep
+!data/annotated/.gitkeep
+
+# Frontend
+frontend/node_modules/
+frontend/dist/
+
+# Misc
+.DS_Store
+Thumbs.db
+*.log
