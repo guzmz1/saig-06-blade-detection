@@ -1,0 +1,12 @@
+services:
+  blade-review-06:
+    build: .
+    container_name: saig-06-blade-review
+    ports:
+      - "8006:8006"
+    volumes:
+      - ./data:/app/data
+      - ./models:/app/models:ro
+    environment:
+      - PYTHONUNBUFFERED=1
+    restart: unless-stopped
