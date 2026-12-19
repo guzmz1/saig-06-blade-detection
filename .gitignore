@@ -27,3 +27,5 @@ frontend/dist/
 .DS_Store
 Thumbs.db
 *.log
+# Exclude >100MB OpenCLIP weight from GitHub push
+**/vit_b_32_local.pt
